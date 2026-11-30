@@ -26,7 +26,7 @@ I'm an **IT / IAM professional** building hands-on experience with identity, acc
 
 | Project | Focus | Status |
 |:--|:--|:--|
-| [IAM SSO & Identity Lifecycle](https://github.com/RPetitmay/iam-sso-mfa-okta-lab) | OIDC, SSO, MFA policy, group-based access control and troubleshooting | 🟡 In progress |
+| [IAM SSO & Identity Lifecycle](https://github.com/RPetitmay/iam-sso-mfa-okta-lab) | OIDC, SSO, MFA policy, group-based access control and troubleshooting | 🟢 Complete |
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
