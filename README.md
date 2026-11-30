@@ -34,9 +34,9 @@ I'm an **IT / IAM professional** building hands-on experience with identity, acc
 
 | Project | Focus | Status
 |:--|:--|:--|
-| [Prerequisites & Installation](https://github.com/RPetitmay/osticket-prereqs) | Azure VMs, IIS, RDP | 🟢 Complete
-| [Post-Installation Configuration](https://github.com/RPetitmay/post-install-config) | Roles, departments, teams, SLAs | 🟢 Complete
-| [Ticket Lifecycle Examples](https://github.com/RPetitmay/ticket-lifecycle) | Intake, assignment, resolution | 🟢 Complete
+| [osTicket-Prerequisites & Installation](https://github.com/RPetitmay/osticket-prereqs) | Azure VMs, IIS, RDP | 🟢 Complete
+| [osTicket-Post-Installation Configuration](https://github.com/RPetitmay/post-install-config) | Roles, departments, teams, SLAs | 🟢 Complete
+| [osTicket-Ticket Lifecycle Examples](https://github.com/RPetitmay/ticket-lifecycle) | Intake, assignment, resolution | 🟢 Complete
 | [On-premises Active Directory in Azure VMs](https://github.com/RPetitmay/configure-ad) | AD DS, DNS, file shares, permissions, PowerShell | 🟢 Complete
 | [NSGs & Inspecting Network Protocols](https://github.com/RPetitmay/azure-network-protocols) | Wireshark, NSGs, SSH, RDP, DNS, ICMP | 🟢 Complete
 | [Windows Backup & Restore](https://github.com/RPetitmay/windows-backup-restore) | Recovery Services Vault, disaster recovery | 🟢 Complete
