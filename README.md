@@ -114,5 +114,6 @@ A new hands-on lab every week, built around the work IAM analysts and engineers 
 <div align="center">
 
 <a href="https://linkedin.com/in/rpetitmay/"><img src="https://img.shields.io/badge/Let's_connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+<a href="https://profile.coursecareers.com/robbens.petitmay"><img src="https://img.shields.io/badge/View_my_CourseCareers_Portfolio-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CourseCareers portfolio"/></a>
 
 </div>
