@@ -24,24 +24,37 @@ I'm an **IT / IAM professional** building hands-on experience with identity, acc
 
 ## 🔐 Identity & Access Management Projects
 
-| Project | Focus | Status |
-|:--|:--|:--|
-| [IAM SSO & Identity Lifecycle](https://github.com/RPetitmay/iam-sso-mfa-okta-lab) | OIDC, SSO, MFA policy, group-based access control and troubleshooting | 🟢 Complete |
+A new hands-on lab every week, built around the work IAM analysts and engineers do day to day. Every lab is documented with four pillars:
+
+**🧩 Real-world scenario** &nbsp;·&nbsp; **🛠️ What I built** &nbsp;·&nbsp; **📸 Screenshots** &nbsp;·&nbsp; **🔧 Troubleshooting log** (what broke and the fix)
+
+<sub>🟢 Complete &nbsp;·&nbsp; 🟡 In Progress &nbsp;·&nbsp; ⚪ Planned</sub>
+
+| Project | Purpose | Stack | Key Skills | Status |
+|:--|:--|:--|:--|:--|
+| [IAM SSO & Access Control Lab](https://github.com/RPetitmay/iam-sso-mfa-okta-lab) | Apps need single sign-on, and admins need stronger MFA than everyone else | Okta, OIDC, SAML | SSO, phishing-resistant MFA, group-based auth policies, token troubleshooting | 🟢 Complete |
+| **Hybrid Identity with Entra Connect** | A company with on-prem AD wants staff to use one set of credentials for Microsoft 365 | Active Directory, Entra Connect Sync, Entra ID | Directory sync, password hash sync, OU filtering, sync error fixes | ⚪ Planned · Week 1 |
+| **SAML SSO for a SaaS App** | A new SaaS app's sign-in fails after go-live because of a claims mismatch | Entra ID Enterprise Apps, SAML 2.0, SAML-tracer | SAML config, claims mapping, certificate rollover, assertion debugging | ⚪ Planned · Week 2 |
+| **Phishing-Resistant MFA Rollout** | After an MFA-fatigue attack, leadership wants push-only MFA replaced for high-risk users | Entra ID, Conditional Access, FIDO2 passkeys | Authentication strengths, staged rollout, break-glass accounts, sign-in log analysis | ⚪ Planned · Week 3 |
+| **Joiner-Mover-Leaver Automation** | New hires wait days for access and ex-employees keep it after they leave | Okta Workflows, SCIM | Lifecycle automation, provisioning, deprovisioning, HR-driven events | ⚪ Planned · Week 4 |
+| **Just-in-Time Privileged Access** | An audit finds 9 permanent Global Admins and no approval trail | Entra PIM, Entra ID P2 | Eligible vs. active roles, approval workflows, activation auditing | ⚪ Planned · Week 5 |
+| **Access Review & Audit Evidence** | Auditors need proof of who can reach the finance app and that access was re-approved | Entra ID Governance, Microsoft Graph PowerShell | Access reviews, entitlement reports, removing stale access, audit evidence | ⚪ Planned · Week 6 |
+| **Compromised Account Investigation** | A user's sign-in is flagged as risky from an impossible-travel location | Entra ID Protection, Microsoft Sentinel, KQL | Risky sign-in triage, session revocation, KQL hunting, incident write-up | ⚪ Planned · Week 7 |
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 💻 Information Technology Projects
 
-| Project | Focus | Status
-|:--|:--|:--|
-| [osTicket-Prerequisites & Installation](https://github.com/RPetitmay/osticket-prereqs) | Azure VMs, IIS, RDP | 🟢 Complete
-| [osTicket-Post-Installation Configuration](https://github.com/RPetitmay/post-install-config) | Roles, departments, teams, SLAs | 🟢 Complete
-| [osTicket-Ticket Lifecycle Examples](https://github.com/RPetitmay/ticket-lifecycle) | Intake, assignment, resolution | 🟢 Complete
-| [On-premises Active Directory in Azure VMs](https://github.com/RPetitmay/configure-ad) | AD DS, DNS, file shares, permissions, PowerShell | 🟢 Complete
-| [NSGs & Inspecting Network Protocols](https://github.com/RPetitmay/azure-network-protocols) | Wireshark, NSGs, SSH, RDP, DNS, ICMP | 🟢 Complete
-| [Windows Backup & Restore](https://github.com/RPetitmay/windows-backup-restore) | Recovery Services Vault, disaster recovery | 🟢 Complete
-| [Microsoft Office 365 Troubleshooting](https://github.com/RPetitmay/office365-troubleshooting) | Outlook, OneDrive, SharePoint | 🟢 Complete
-| [VPN Setup & Usage in Azure VMs](https://github.com/RPetitmay/vpn-setup) | Proton VPN, IP/geolocation testing | 🟢 Complete
+| Project | Purpose | Stack | Key Skills | Status |
+|:--|:--|:--|:--|:--|
+| [osTicket: Prerequisites & Installation](https://github.com/RPetitmay/osticket-prereqs) | Stand up a working help desk ticketing system from scratch | Azure VMs, IIS, PHP, MySQL | Web server setup, RDP, dependency installs | 🟢 Complete |
+| [osTicket: Post-Install Configuration](https://github.com/RPetitmay/post-install-config) | Configure the help desk the way a real IT team would run it | osTicket | Roles, departments, teams, SLAs | 🟢 Complete |
+| [osTicket: Ticket Lifecycle](https://github.com/RPetitmay/ticket-lifecycle) | Work tickets from intake to resolution under SLA | osTicket | Triage, assignment, escalation, resolution | 🟢 Complete |
+| [Active Directory in Azure VMs](https://github.com/RPetitmay/configure-ad) | Build an on-prem style domain and manage users, shares and permissions | Windows Server, AD DS, DNS, PowerShell | Domain controller setup, file shares, permissions, bulk user creation | 🟢 Complete |
+| [NSGs & Network Protocols](https://github.com/RPetitmay/azure-network-protocols) | Observe and control traffic between cloud VMs | Azure, Wireshark | NSG rules, SSH, RDP, DNS, ICMP inspection | 🟢 Complete |
+| [Windows Backup & Restore](https://github.com/RPetitmay/windows-backup-restore) | Protect a VM and recover it after data loss | Azure Recovery Services Vault | Backup policy, restore, disaster recovery | 🟢 Complete |
+| [Office 365 Troubleshooting](https://github.com/RPetitmay/office365-troubleshooting) | Resolve common end-user Microsoft 365 issues | Outlook, OneDrive, SharePoint | User support, sync and access troubleshooting | 🟢 Complete |
+| [VPN Setup in Azure VMs](https://github.com/RPetitmay/vpn-setup) | Verify how a VPN changes a machine's public IP and location | Azure VMs, Proton VPN | IP and geolocation testing | 🟢 Complete |
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
@@ -71,7 +84,7 @@ I'm an **IT / IAM professional** building hands-on experience with identity, acc
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/certs.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/certs-light.svg">
-  <img src="./assets/certs.svg" width="100%" alt="Certification progress: CompTIA Security+ certified, AZ-900 certified, SC-300 in progress">
+  <img src="./assets/certs.svg" width="100%" alt="Certification progress: CompTIA Security+ certified, AZ-900 certified, SC-300 in progress. Roadmap: SC-900, Okta Certified Professional, MS-102, CompTIA CySA+, CISSP">
 </picture>
 
 <br/><br/>
@@ -79,6 +92,18 @@ I'm an **IT / IAM professional** building hands-on experience with identity, acc
 <a href="https://www.credly.com/badges/9e258ea5-17d0-4715-892b-4c1bb109c65d"><img src="https://img.shields.io/badge/CompTIA_Security%2B-Verify-10B981?style=for-the-badge&logo=comptia&logoColor=white&labelColor=0F172A" alt="Verify CompTIA Security+"/></a>
 <a href="https://learn.microsoft.com/api/credentials/share/en-us/RobbensPetitmay-5495/C0932678243F502A?sharingId=D8E37DAA0706ED03"><img src="https://img.shields.io/badge/AZ--900-Verify-10B981?style=for-the-badge&logo=microsoftazure&logoColor=white&labelColor=0F172A" alt="Verify AZ-900"/></a>
 <img src="https://img.shields.io/badge/SC--300-In_Progress-F59E0B?style=for-the-badge&logo=microsoft&logoColor=white&labelColor=0F172A" alt="SC-300 — In Progress"/>
+
+<br/><br/>
+
+<sub><b>ROADMAP</b></sub>
+
+<br/>
+
+<img src="https://img.shields.io/badge/SC--900-Planned-64748B?style=flat-square&logo=microsoft&logoColor=white&labelColor=0F172A" alt="SC-900 — Planned"/>
+<img src="https://img.shields.io/badge/Okta_Certified_Professional-Planned-64748B?style=flat-square&logo=okta&logoColor=white&labelColor=0F172A" alt="Okta Certified Professional — Planned"/>
+<img src="https://img.shields.io/badge/MS--102-Planned-64748B?style=flat-square&logo=microsoft&logoColor=white&labelColor=0F172A" alt="MS-102 — Planned"/>
+<img src="https://img.shields.io/badge/CompTIA_CySA%2B-Planned-64748B?style=flat-square&logo=comptia&logoColor=white&labelColor=0F172A" alt="CompTIA CySA+ — Planned"/>
+<img src="https://img.shields.io/badge/CISSP-Planned-64748B?style=flat-square&labelColor=0F172A" alt="CISSP — Planned"/>
 
 </div>
 
