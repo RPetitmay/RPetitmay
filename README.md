@@ -24,7 +24,7 @@ I'm an **IT / IAM professional** building hands-on experience with identity, acc
 
 ## 🔐 Identity & Access Management Projects
 
-A new hands-on lab every week, built around the work IAM analysts and engineers do day to day. Every lab is documented with four pillars:
+Hands-on labs built around the work IAM analysts and engineers do day to day. Every lab is documented with four pillars:
 
 **🧩 Real-world scenario** &nbsp;·&nbsp; **🛠️ What I built** &nbsp;·&nbsp; **📸 Screenshots** &nbsp;·&nbsp; **🔧 Troubleshooting log** (what broke and the fix)
 
@@ -33,13 +33,13 @@ A new hands-on lab every week, built around the work IAM analysts and engineers 
 | Project | Purpose | Stack | Key Skills | Status |
 |:--|:--|:--|:--|:--|
 | [IAM SSO & Access Control Lab](https://github.com/RPetitmay/iam-sso-mfa-okta-lab) | Apps need single sign-on, and admins need stronger MFA than everyone else | Okta, OIDC, SAML | SSO, phishing-resistant MFA, group-based auth policies, token troubleshooting | 🟢 Complete |
-| **Hybrid Identity with Entra Connect** | A company with on-prem AD wants staff to use one set of credentials for Microsoft 365 | Active Directory, Entra Connect Sync, Entra ID | Directory sync, password hash sync, OU filtering, sync error fixes | ⚪ Planned · Week 1 |
-| **SAML SSO for a SaaS App** | A new SaaS app's sign-in fails after go-live because of a claims mismatch | Entra ID Enterprise Apps, SAML 2.0, SAML-tracer | SAML config, claims mapping, certificate rollover, assertion debugging | ⚪ Planned · Week 2 |
-| **Phishing-Resistant MFA Rollout** | After an MFA-fatigue attack, leadership wants push-only MFA replaced for high-risk users | Entra ID, Conditional Access, FIDO2 passkeys | Authentication strengths, staged rollout, break-glass accounts, sign-in log analysis | ⚪ Planned · Week 3 |
-| **Joiner-Mover-Leaver Automation** | New hires wait days for access and ex-employees keep it after they leave | Okta Workflows, SCIM | Lifecycle automation, provisioning, deprovisioning, HR-driven events | ⚪ Planned · Week 4 |
-| **Just-in-Time Privileged Access** | An audit finds 9 permanent Global Admins and no approval trail | Entra PIM, Entra ID P2 | Eligible vs. active roles, approval workflows, activation auditing | ⚪ Planned · Week 5 |
-| **Access Review & Audit Evidence** | Auditors need proof of who can reach the finance app and that access was re-approved | Entra ID Governance, Microsoft Graph PowerShell | Access reviews, entitlement reports, removing stale access, audit evidence | ⚪ Planned · Week 6 |
-| **Compromised Account Investigation** | A user's sign-in is flagged as risky from an impossible-travel location | Entra ID Protection, Microsoft Sentinel, KQL | Risky sign-in triage, session revocation, KQL hunting, incident write-up | ⚪ Planned · Week 7 |
+| **Hybrid Identity with Entra Connect** | A company with on-prem AD wants staff to use one set of credentials for Microsoft 365 | Active Directory, Entra Connect Sync, Entra ID | Directory sync, password hash sync, OU filtering, sync error fixes | ⚪ Planned |
+| **SAML SSO for a SaaS App** | A new SaaS app's sign-in fails after go-live because of a claims mismatch | Entra ID Enterprise Apps, SAML 2.0, SAML-tracer | SAML config, claims mapping, certificate rollover, assertion debugging | ⚪ Planned |
+| **Phishing-Resistant MFA Rollout** | After an MFA-fatigue attack, leadership wants push-only MFA replaced for high-risk users | Entra ID, Conditional Access, FIDO2 passkeys | Authentication strengths, staged rollout, break-glass accounts, sign-in log analysis | ⚪ Planned |
+| **Joiner-Mover-Leaver Automation** | New hires wait days for access and ex-employees keep it after they leave | Okta Workflows, SCIM | Lifecycle automation, provisioning, deprovisioning, HR-driven events | ⚪ Planned |
+| **Just-in-Time Privileged Access** | An audit finds 9 permanent Global Admins and no approval trail | Entra PIM, Entra ID P2 | Eligible vs. active roles, approval workflows, activation auditing | ⚪ Planned |
+| **Access Review & Audit Evidence** | Auditors need proof of who can reach the finance app and that access was re-approved | Entra ID Governance, Microsoft Graph PowerShell | Access reviews, entitlement reports, removing stale access, audit evidence | ⚪ Planned |
+| **Compromised Account Investigation** | A user's sign-in is flagged as risky from an impossible-travel location | Entra ID Protection, Microsoft Sentinel, KQL | Risky sign-in triage, session revocation, KQL hunting, incident write-up | ⚪ Planned |
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
