@@ -84,7 +84,7 @@ A new hands-on lab every week, built around the work IAM analysts and engineers 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/certs.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/certs-light.svg">
-  <img src="./assets/certs.svg" width="100%" alt="Certification progress: CompTIA Security+ certified, AZ-900 certified, SC-300 in progress. Roadmap: SC-900, Okta Certified Professional, MS-102, CompTIA CySA+, CISSP">
+  <img src="./assets/certs.svg" width="100%" alt="Certification progress: CompTIA Security+ certified, AZ-900 certified, SC-300 in progress. Roadmap: Okta Certified Professional, MS-102, CompTIA CySA+, CISSP">
 </picture>
 
 <br/><br/>
@@ -99,7 +99,6 @@ A new hands-on lab every week, built around the work IAM analysts and engineers 
 
 <br/>
 
-<img src="https://img.shields.io/badge/SC--900-Planned-64748B?style=flat-square&logo=microsoft&logoColor=white&labelColor=0F172A" alt="SC-900 — Planned"/>
 <img src="https://img.shields.io/badge/Okta_Certified_Professional-Planned-64748B?style=flat-square&logo=okta&logoColor=white&labelColor=0F172A" alt="Okta Certified Professional — Planned"/>
 <img src="https://img.shields.io/badge/MS--102-Planned-64748B?style=flat-square&logo=microsoft&logoColor=white&labelColor=0F172A" alt="MS-102 — Planned"/>
 <img src="https://img.shields.io/badge/CompTIA_CySA%2B-Planned-64748B?style=flat-square&logo=comptia&logoColor=white&labelColor=0F172A" alt="CompTIA CySA+ — Planned"/>
