@@ -62,13 +62,19 @@ A new hands-on lab every week, built around the work IAM analysts and engineers 
 
 <div align="center">
 
+<img src="https://img.shields.io/badge/Okta-0F172A?style=for-the-badge&logo=okta&logoColor=22D3EE" alt="Okta"/>
 <img src="https://img.shields.io/badge/Microsoft_Entra_ID-0F172A?style=for-the-badge&logo=microsoft&logoColor=22D3EE" alt="Microsoft Entra ID"/>
 <img src="https://img.shields.io/badge/Active_Directory-0F172A?style=for-the-badge&logo=windows&logoColor=22D3EE" alt="Active Directory"/>
-<img src="https://img.shields.io/badge/Azure-0F172A?style=for-the-badge&logo=microsoftazure&logoColor=22D3EE" alt="Azure"/>
-<img src="https://img.shields.io/badge/Microsoft_365-0F172A?style=for-the-badge&logo=microsoft&logoColor=A78BFA" alt="Microsoft 365"/>
-<img src="https://img.shields.io/badge/PowerShell-0F172A?style=for-the-badge&logo=powershell&logoColor=A78BFA" alt="PowerShell"/>
+<img src="https://img.shields.io/badge/SAML_2.0_%26_OIDC-0F172A?style=for-the-badge&logoColor=22D3EE" alt="SAML 2.0 and OIDC"/>
+<img src="https://img.shields.io/badge/OAuth_2.0-0F172A?style=for-the-badge&logoColor=22D3EE" alt="OAuth 2.0"/>
 <br/>
-<img src="https://img.shields.io/badge/Windows_Server-0F172A?style=for-the-badge&logo=windows&logoColor=A78BFA" alt="Windows Server"/>
+<img src="https://img.shields.io/badge/PowerShell-0F172A?style=for-the-badge&logo=powershell&logoColor=A78BFA" alt="PowerShell"/>
+<img src="https://img.shields.io/badge/Azure-0F172A?style=for-the-badge&logo=microsoftazure&logoColor=A78BFA" alt="Azure"/>
+<img src="https://img.shields.io/badge/Microsoft_365-0F172A?style=for-the-badge&logo=microsoft&logoColor=A78BFA" alt="Microsoft 365"/>
+<img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=A78BFA" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=A78BFA" alt="GitHub"/>
+<br/>
+<img src="https://img.shields.io/badge/Windows_Server-0F172A?style=for-the-badge&logo=windows&logoColor=34D399" alt="Windows Server"/>
 <img src="https://img.shields.io/badge/Linux-0F172A?style=for-the-badge&logo=linux&logoColor=34D399" alt="Linux"/>
 <img src="https://img.shields.io/badge/Wireshark-0F172A?style=for-the-badge&logo=wireshark&logoColor=34D399" alt="Wireshark"/>
 <img src="https://img.shields.io/badge/osTicket-0F172A?style=for-the-badge" alt="osTicket"/>
