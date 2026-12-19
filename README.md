@@ -108,6 +108,35 @@ A new hands-on lab every week, built around the work IAM analysts and engineers 
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
+## 🏅 Earned Badges
+
+<p align="center">
+  <img src="assets/earned-badges-header.svg" alt="Earned badges. Click a badge to verify it." width="100%" />
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="260">
+      <a href="PASTE_SECURITY_PLUS_BADGE_URL" target="_blank">
+        <img src="assets/security-plus.png" alt="CompTIA Security+ certification badge" width="170" />
+      </a>
+      <br /><b>CompTIA Security+</b>
+      <br /><sub>Click to verify</sub>
+    </td>
+    <td align="center" width="260">
+      <a href="PASTE_AZ900_BADGE_URL" target="_blank">
+        <img src="assets/az-900.png" alt="Microsoft Azure Fundamentals AZ-900 certification badge" width="170" />
+      </a>
+      <br /><b>AZ-900 Azure Fundamentals</b>
+      <br /><sub>Click to verify</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="assets/gradient-divider.svg" alt="" width="100%" />
+</p>
+
 ## 🤝 Connect
 
 <div align="center">
